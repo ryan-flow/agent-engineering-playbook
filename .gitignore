@@ -1,0 +1,21 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+
+# 临时与草稿
+.tmp-*
+*.tmp
+*.bak
+draft-*
+
+# 本项目禁止提交的内容：任何含真实项目信息的填好的模板
+# 模板只以占位符形式提交，填写后的实例属于各自项目的私有仓库
+*-filled.md
+*.local.md
